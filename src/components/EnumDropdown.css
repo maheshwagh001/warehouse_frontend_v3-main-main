@@ -1,0 +1,66 @@
+.enum-dropdown-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.enum-dropdown-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.enum-dropdown-label .required-indicator {
+  color: #DC2626;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.required-asterisk {
+  color: #DC2626;
+  margin-left: 0.25rem;
+}
+
+.enum-dropdown {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: white;
+  color: #111827;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+
+.enum-dropdown:focus {
+  outline: none;
+  border-color: #6B46C1;
+  box-shadow: 0 0 0 3px rgba(107, 70, 193, 0.1);
+}
+
+.enum-dropdown:hover {
+  border-color: #9CA3AF;
+}
+
+.enum-dropdown:disabled {
+  background-color: #F3F4F6;
+  color: #9CA3AF;
+  cursor: not-allowed;
+}
+
+.enum-dropdown.error {
+  border-color: #DC2626;
+  border-width: 2px;
+}
+
+.enum-dropdown.error:focus {
+  outline: none;
+  border-color: #DC2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}

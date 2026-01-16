@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Warehouse building -->
+  <rect x="8" y="32" width="48" height="24" fill="#6B46C1" stroke="#5B21B6" stroke-width="2"/>
+  <!-- Roof -->
+  <polygon points="8,32 32,16 56,32" fill="#8B5CF6" stroke="#7C3AED" stroke-width="2"/>
+  <!-- Door -->
+  <rect x="26" y="44" width="12" height="12" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"/>
+  <!-- Windows -->
+  <rect x="14" y="38" width="8" height="8" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+  <rect x="42" y="38" width="8" height="8" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+  <!-- Storage boxes/pallets -->
+  <rect x="16" y="52" width="6" height="4" fill="#FCD34D" opacity="0.8"/>
+  <rect x="42" y="52" width="6" height="4" fill="#FCD34D" opacity="0.8"/>
+</svg>

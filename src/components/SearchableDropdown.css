@@ -1,0 +1,131 @@
+.searchable-dropdown-container {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.searchable-dropdown-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.searchable-dropdown-label .required-indicator {
+  color: #DC2626;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.searchable-dropdown {
+  position: relative;
+  width: 100%;
+}
+
+.searchable-dropdown-trigger {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: white;
+  color: #111827;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+
+.searchable-dropdown-trigger:hover {
+  border-color: #9CA3AF;
+}
+
+.searchable-dropdown.error .searchable-dropdown-trigger {
+  border-color: #DC2626;
+  border-width: 2px;
+}
+
+.selected-value {
+  color: #111827;
+}
+
+.placeholder {
+  color: #9CA3AF;
+}
+
+.dropdown-arrow {
+  color: #6B7280;
+  font-size: 0.75rem;
+}
+
+.searchable-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 0.25rem;
+  background: white;
+  border: 1px solid #D1D5DB;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  z-index: 1000;
+  max-height: 300px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.searchable-dropdown-search {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-bottom: 1px solid #E5E7EB;
+  font-size: 0.9375rem;
+  outline: none;
+}
+
+.searchable-dropdown-search:focus {
+  border-bottom-color: #6B46C1;
+}
+
+.searchable-dropdown-options {
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.searchable-dropdown-option {
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 0.9375rem;
+  color: #111827;
+}
+
+.searchable-dropdown-option:hover {
+  background-color: #F3F4F6;
+}
+
+.searchable-dropdown-option.selected {
+  background-color: #EDE9FE;
+  color: #6B46C1;
+  font-weight: 500;
+}
+
+.searchable-dropdown-no-results {
+  padding: 0.75rem 1rem;
+  color: #6B7280;
+  font-size: 0.9375rem;
+  text-align: center;
+}
+
+.error-message {
+  color: #DC2626;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
